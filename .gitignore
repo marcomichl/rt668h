@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# radio backups and working files created by rt668h.py
+rt668h-backup-*.dat
+*.yaml
+*.yml
+
+# vendor software (do not redistribute)
+*.exe
+*.msi
+*.zip
+*.7z
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

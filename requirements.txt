@@ -1,0 +1,4 @@
+# RT668H radio programmer - runtime dependencies
+# Install with:  pip install -r requirements.txt
+pyserial>=3.5    # serial communication with the radio
+PyYAML>=5.4      # reading/writing the YAML codeplug config
